@@ -60,7 +60,7 @@
         /* Adjust Day 1 and Day 2 to position content lower */
         #day1, #day2 {
             justify-content: flex-start;
-            padding-top: 250px;
+            padding-top: 250px; /* Push content further down */
         }
 
         /* Logo */
@@ -69,6 +69,23 @@
             height: auto;
             margin-bottom: 30px;
             max-width: 90%;
+        }
+
+        /* LIWA Title */
+        .liwa-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 80px;
+            font-weight: 900;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            background: linear-gradient(90deg, #00ff41, #00d4ff, #00ff41);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 3s linear infinite;
+            text-shadow: 0 0 30px rgba(0, 255, 65, 0.5);
+            margin-bottom: 20px;
         }
 
         /* Bot Image on Home Page */
@@ -220,7 +237,7 @@
         /* Speaker Cards */
         .speakers-container {
             width: 100%;
-            max-width: 600px;
+            max-width: 800px;
             height: 70vh;
             overflow-y: auto;
             padding: 20px;
@@ -262,8 +279,8 @@
         /* Agenda Items */
         .agenda-container {
             width: 100%;
-            max-width: 600px;
-            height: 70vh;
+            max-width: 1100px;
+            height: 55vh;
             overflow-y: auto;
             padding: 20px;
         }
@@ -286,15 +303,23 @@
 
         .agenda-title {
             font-size: 22px;
-            color: #00d4ff;
-            margin-bottom: 8px;
             font-weight: 700;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #00ff41, #00d4ff, #00ff41);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 3s linear infinite;
+            text-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
         }
 
         .agenda-description {
-            color: #7effad;
-            font-size: 16px;
+            color: #00d4ff;
+            font-size: 18px;
             line-height: 1.5;
+            font-weight: 700;
         }
 
         /* Scrollbar Styling */
@@ -352,6 +377,11 @@
                 letter-spacing: 3px;
             }
 
+            .liwa-title {
+                font-size: 60px;
+                letter-spacing: 6px;
+            }
+
             .cyber-button {
                 padding: 40px 100px;
                 font-size: 20px;
@@ -378,8 +408,8 @@
 
             .speakers-container,
             .agenda-container {
-                max-width: 550px;
-                height: 65vh;
+                max-width: 1000px;
+                height: 50vh;
             }
 
             .back-button {
@@ -402,7 +432,16 @@
             }
 
             #day1, #day2 {
-                padding-top: 200px;
+                padding-top: 200px; /* Adjust for smaller screens */
+            }
+
+            .agenda-description {
+                font-size: 16px;
+            }
+
+            .agenda-title {
+                font-size: 20px;
+                letter-spacing: 1px;
             }
         }
 
@@ -421,6 +460,11 @@
                 font-size: 28px;
                 letter-spacing: 2px;
                 margin-bottom: 30px;
+            }
+
+            .liwa-title {
+                font-size: 48px;
+                letter-spacing: 4px;
             }
 
             .cyber-button {
@@ -464,7 +508,7 @@
             .speakers-container,
             .agenda-container {
                 max-width: 90%;
-                height: 60vh;
+                height: 45vh;
                 padding: 15px;
             }
 
@@ -500,7 +544,7 @@
             }
 
             .agenda-description {
-                font-size: 14px;
+                font-size: 15px;
             }
 
             .back-button {
@@ -511,7 +555,7 @@
             }
 
             #day1, #day2 {
-                padding-top: 150px;
+                padding-top: 150px; /* Adjust for smaller screens */
             }
         }
 
@@ -531,6 +575,11 @@
                 letter-spacing: 1px;
                 margin-bottom: 20px;
                 padding: 0 10px;
+            }
+
+            .liwa-title {
+                font-size: 36px;
+                letter-spacing: 3px;
             }
 
             .cyber-button {
@@ -574,7 +623,7 @@
             .speakers-container,
             .agenda-container {
                 max-width: 95%;
-                height: 55vh;
+                height: 40vh;
                 padding: 10px;
             }
 
@@ -613,7 +662,7 @@
             }
 
             .agenda-description {
-                font-size: 13px;
+                font-size: 14px;
             }
 
             .back-button {
@@ -624,7 +673,7 @@
             }
 
             #day1, #day2 {
-                padding-top: 120px;
+                padding-top: 120px; /* Adjust for smaller screens */
             }
         }
 
@@ -636,6 +685,11 @@
 
             .page-title {
                 font-size: 18px;
+            }
+
+            .liwa-title {
+                font-size: 30px;
+                letter-spacing: 2px;
             }
 
             .cyber-button {
@@ -664,7 +718,7 @@
 
             .speakers-container,
             .agenda-container {
-                height: 50vh;
+                height: 35vh;
             }
 
             .speaker-info h3 {
@@ -684,7 +738,7 @@
             }
 
             .agenda-description {
-                font-size: 12px;
+                font-size: 13px;
             }
 
             .back-button {
@@ -695,7 +749,7 @@
             }
 
             #day1, #day2 {
-                padding-top: 100px;
+                padding-top: 100px; /* Adjust for very small screens */
             }
         }
 
@@ -707,6 +761,11 @@
 
             .page-title {
                 font-size: 60px;
+            }
+
+            .liwa-title {
+                font-size: 100px;
+                letter-spacing: 10px;
             }
 
             .cyber-button {
@@ -733,7 +792,8 @@
 
             .speakers-container,
             .agenda-container {
-                max-width: 900px;
+                max-width: 1300px;
+                height: 65vh;
             }
 
             .speaker-card {
@@ -767,7 +827,7 @@
             }
 
             .agenda-description {
-                font-size: 22px;
+                font-size: 24px;
             }
 
             .back-button {
@@ -789,7 +849,7 @@
             }
 
             #day1, #day2 {
-                padding-top: 300px;
+                padding-top: 300px; /* Adjust for larger screens */
             }
         }
     </style>
@@ -813,6 +873,8 @@
         <img src="static/logo1.png" alt="Cyber Security Summit Logo" class="page-logo">
         <br>
         <br>
+        <br>
+        <h2 class="liwa-title">VEMBANAD 2</h2>
         <br>
         <br>
         <br>
@@ -839,65 +901,68 @@
         <img src="static/bot4.png" alt="Cyber Bot Image" class="bot-image-days">
     </div>
 
-    <!-- Day 1 - Speakers Page -->
+    <!-- Day 1 - Agenda Page -->
     <div class="page" id="day1">
         <img src="static/logo1.png" alt="Cyber Security Summit Logo" class="page-logo">
         <br>
         <br>
         <br>
+        <h1 class="page-title">Day 1 - Agenda</h1>
         <br>
         <br>
         <br>
-        <h1 class="page-title">Day 1 - Speakers</h1>
-        <br>
-        <br>
-        <br>
-        <div class="speakers-container">
-            <div class="speaker-card">
-                <img src="static/1.jpg" alt="Alex Kensington" class="speaker-image">
-                <div class="speaker-info">
-                    <h3>Alex Kensington</h3>
-                    <p>Chief Security Officer at CyberCore Inc. Specializing in penetration testing and vulnerability assessment with 15+ years of experience in securing enterprise systems.</p>
-                </div>
+        <div class="agenda-container">
+            <div class="agenda-item">
+                <div class="agenda-time">10:45 AM - 11:00 AM</div>
+                <div class="agenda-title">TEA BREAK</div>
+                <div class="agenda-description"></div>
             </div>
-            <div class="speaker-card">
-                <img src="static/2.jpg" alt="Sarah Mitchell" class="speaker-image">
-                <div class="speaker-info">
-                    <h3>Sarah Mitchell</h3>
-                    <p>Ethical Hacker & Security Researcher. Known for discovering critical zero-day vulnerabilities in major platforms. TEDx speaker on cyber warfare.</p>
-                </div>
+            <div class="agenda-item">
+                <div class="agenda-time">11:00 AM - 12:00 PM</div>
+                <div class="agenda-title">[PANEL] Fintech Security & Privacy in the Next Decade: Evolving from Compliance to Competitive Advantage</div>
+                <div class="agenda-description">Moderator: Pravin Kumar<br>Panel Members<br>Vijayakumar Chandrasekaran<br>Himanshu Kumar Das<br>Balakrishnan A<br>TBA</div>
             </div>
-            <div class="speaker-card">
-                <img src="static/3.jpg" alt="Raj Johnson" class="speaker-image">
-                <div class="speaker-info">
-                    <h3>Raj Johnson</h3>
-                    <p>Blockchain Security Expert and Cryptography Specialist. Author of "Securing the Decentralized Future" and advisor to multiple Fortune 500 companies.</p>
-                </div>
+            <div class="agenda-item">
+                <div class="agenda-time">12:00 PM - 12:30 PM</div>
+                <div class="agenda-title">Cyber Resilient Supervision</div>
+                <div class="agenda-description">By : Sailaja Rani Jampala</div>
             </div>
-            <div class="speaker-card">
-                <img src="static/4.jpg" alt="Linda Chen" class="speaker-image">
-                <div class="speaker-info">
-                    <h3>Linda Chen</h3>
-                    <p>AI Security Architect at TechGuard Solutions. Leading research in machine learning-based threat detection and autonomous security systems.</p>
-                </div>
+            <div class="agenda-item">
+                <div class="agenda-time">12:30 PM - 01:00 PM</div>
+                <div class="agenda-title">Why FinTechs should mature from Vulnerability Management to Exposure Management</div>
+                <div class="agenda-description">By : Prateek Bhajanka</div>
             </div>
-            <div class="speaker-card">
-                <img src="static/5.jpg" alt="Marcus Peterson" class="speaker-image">
-                <div class="speaker-info">
-                    <h3>Marcus Peterson</h3>
-                    <p>Former FBI Cybercrime Investigator. Now consulting on digital forensics and incident response strategies for global organizations.</p>
-                </div>
+            <div class="agenda-item">
+                <div class="agenda-time">01:00 PM - 02:00 PM</div>
+                <div class="agenda-title">LUNCH BREAK</div>
+                <div class="agenda-description"></div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">02:00 PM - 03:00 PM</div>
+                <div class="agenda-title">[PANEL] Innovation vs. Risk: Securing Fintech Growth in a Hyper-Connected World</div>
+                <div class="agenda-description">Moderator: Venugopal P<br>Panel Members<br>John Varughese<br>Sapann Harish Talwar<br>Jojy Joy<br>Tapendra Dev</div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">03:00 PM - 03:30 PM</div>
+                <div class="agenda-title">AI-Powered Compliance: Transforming Compliance & Risk Management in the Dynamic Regulatory Landscape</div>
+                <div class="agenda-description">By : Smit Patel, CRED</div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">03:30 PM - 03:45 PM</div>
+                <div class="agenda-title">TEA BREAK</div>
+                <div class="agenda-description"></div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">03:45 PM - 04:45 PM</div>
+                <div class="agenda-title">[PANEL] AI in Fintech: Addressing Bias, Safeguarding Privacy, and Managing Cyber Risk</div>
+                <div class="agenda-description">Moderator: Lince Lawrence<br>Panel Members<br>Prabh Nair<br>Biju K<br>Dhawal Shrivastava<br>TBA</div>
             </div>
         </div>
-        <img src="static/bot3.png" alt="Cyber Bot Corner Image" class="bot-image-corner">
     </div>
 
     <!-- Day 2 - Agenda Page -->
     <div class="page" id="day2">
         <img src="static/logo1.png" alt="Cyber Security Summit Logo" class="page-logo">
-        <br>
-        <br>
-        <br>
         <br>
         <br>
         <br>
@@ -907,32 +972,46 @@
         <br>
         <div class="agenda-container">
             <div class="agenda-item">
-                <div class="agenda-time">09:00 AM - 10:30 AM</div>
-                <div class="agenda-title">Opening Keynote: The Future of Cyber Threats</div>
-                <div class="agenda-description">Explore emerging threat landscapes including AI-powered attacks, quantum computing challenges, and the evolution of ransomware.</div>
+                <div class="agenda-time">10:15 AM - 11:15 AM</div>
+                <div class="agenda-title">[PANEL] Privacy by Design: Building Trust While Accelerating Fintech Innovation</div>
+                <div class="agenda-description">Moderator: Dominic Vijay Kumar<br>Panel Members<br>Archana Venugopal<br>G Venkataraman<br>Deepu S<br>Babitha BP</div>
             </div>
             <div class="agenda-item">
-                <div class="agenda-time">10:45 AM - 12:00 PM</div>
-                <div class="agenda-title">Workshop: Advanced Penetration Testing</div>
-                <div class="agenda-description">Hands-on session covering latest penetration testing methodologies, tools, and techniques for red team operations.</div>
+                <div class="agenda-time">11:15 AM - 11:30 AM</div>
+                <div class="agenda-title">TEA BREAK</div>
+                <div class="agenda-description"></div>
             </div>
             <div class="agenda-item">
-                <div class="agenda-time">01:00 PM - 02:30 PM</div>
-                <div class="agenda-title">Panel Discussion: Zero Trust Architecture</div>
-                <div class="agenda-description">Industry leaders discuss implementing zero trust security models in modern enterprise environments and cloud infrastructure.</div>
+                <div class="agenda-time">11:30 AM - 12:30 PM</div>
+                <div class="agenda-title">The Business Domain Specialization in Cybersecurity</div>
+                <div class="agenda-description">By : Georgie Kurien</div>
             </div>
             <div class="agenda-item">
-                <div class="agenda-time">02:45 PM - 04:00 PM</div>
-                <div class="agenda-title">Technical Deep Dive: Securing IoT Ecosystems</div>
-                <div class="agenda-description">Comprehensive analysis of IoT vulnerabilities, best practices for device security, and emerging standards in connected systems.</div>
+                <div class="agenda-time">12:30 PM - 01:00 PM</div>
+                <div class="agenda-title">Beyond Compliance: Why True Data Protection Starts with Privacy By Design</div>
+                <div class="agenda-description">By : Praveen Prabhu</div>
             </div>
             <div class="agenda-item">
-                <div class="agenda-time">04:15 PM - 05:30 PM</div>
-                <div class="agenda-title">Closing Session: Building Cyber Resilience</div>
-                <div class="agenda-description">Strategic approaches to organizational cyber resilience, incident recovery planning, and creating security-aware cultures.</div>
+                <div class="agenda-time">01:00 PM - 02:00 PM</div>
+                <div class="agenda-title">LUNCH BREAK</div>
+                <div class="agenda-description"></div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">02:00 PM - 02:45 PM</div>
+                <div class="agenda-title">[PANEL] Zero Trust in BFSI: Redefining Security Beyond the Perimeter</div>
+                <div class="agenda-description">Moderator: Sridhar Govardhan<br>Panel Members<br>Linson Paul<br>Ajay Kumar<br>Johnson K Jose<br>Sony A</div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">02:45 PM - 03:09 PM</div>
+                <div class="agenda-title">TEA BREAK</div>
+                <div class="agenda-description"></div>
+            </div>
+            <div class="agenda-item">
+                <div class="agenda-time">03:09 PM</div>
+                <div class="agenda-title">MOVE TO TRACK 1 FOR KEYNOTE AND CLOSING CEREMONY</div>
+                <div class="agenda-description"></div>
             </div>
         </div>
-        <img src="static/bot3.png" alt="Cyber Bot Corner Image" class="bot-image-corner">
     </div>
 
     <script>
@@ -975,7 +1054,7 @@
         const particles = [];
         const particleCount = 150;
         const connectionDistance = 200;
-        const maxConnections = 50;
+        const maxConnections = 50; // To improve performance by limiting connections per particle
 
         class Particle {
             constructor() {
@@ -985,6 +1064,7 @@
                 this.vy = (Math.random() - 0.5) * 0.5;
                 this.radius = Math.random() * 3 + 1;
                 this.opacity = Math.random() * 0.4 + 0.2;
+                // Gradient color index (0 for neon blue, 1 for neon purple)
                 this.colorIndex = Math.random();
             }
 
@@ -995,22 +1075,26 @@
                 if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
                 if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
 
+                // Slight random velocity change for organic movement
                 this.vx += (Math.random() - 0.5) * 0.05;
                 this.vy += (Math.random() - 0.5) * 0.05;
 
+                // Limit velocity to prevent too fast movement
                 this.vx = Math.max(Math.min(this.vx, 0.75), -0.75);
                 this.vy = Math.max(Math.min(this.vy, 0.75), -0.75);
             }
 
             draw() {
+                // Create gradient for particle
                 const gradient = ctx.createLinearGradient(this.x - this.radius, this.y - this.radius, this.x + this.radius, this.y + this.radius);
-                gradient.addColorStop(0, `rgba(0, 255, 127, ${this.opacity})`); // Emerald green
-                gradient.addColorStop(1, `rgba(255, 64, 64, ${this.opacity})`); // Coral pink
+                gradient.addColorStop(0, `rgba(0, 212, 255, ${this.opacity})`); // Neon blue
+                gradient.addColorStop(1, `rgba(212, 0, 255, ${this.opacity})`); // Neon purple
+
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
                 ctx.fillStyle = gradient;
                 ctx.shadowBlur = 5;
-                ctx.shadowColor = 'rgba(0, 255, 127, 0.5)';
+                ctx.shadowColor = 'rgba(0, 212, 255, 0.5)';
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
@@ -1037,9 +1121,11 @@
                     const distance = Math.sqrt(dx * dx + dy * dy);
 
                     if (distance < connectionDistance) {
+                        // Create gradient for connection line
                         const gradient = ctx.createLinearGradient(particles[i].x, particles[i].y, particles[j].x, particles[j].y);
-                        gradient.addColorStop(0, `rgba(0, 255, 127, ${0.3 * (1 - distance / connectionDistance)})`);
-                        gradient.addColorStop(1, `rgba(255, 64, 64, ${0.3 * (1 - distance / connectionDistance)})`);
+                        gradient.addColorStop(0, `rgba(0, 212, 255, ${0.3 * (1 - distance / connectionDistance)})`);
+                        gradient.addColorStop(1, `rgba(212, 0, 255, ${0.3 * (1 - distance / connectionDistance)})`);
+
                         ctx.beginPath();
                         ctx.strokeStyle = gradient;
                         ctx.lineWidth = 0.5;
